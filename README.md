@@ -1,8 +1,8 @@
 # 别开别的 · Only One  一次只干一件事
 
-> 你是否在该工作或学习的时候鼠标还忍不住点向那些社交媒体，或者浏览器App？为了解决这个烦恼，我开发出了“Only One”App。
+> 你是否在该工作或学习的时候鼠标还忍不住点向那些社交媒体，或者浏览器App？为了解决这个烦恼，我开发出了“别开别的”App。
 
-“Only One”是一款面向 macOS 的专注工具。你先写下自己的计划，选择这段时间允许使用的 App，然后开始。App限制会生效。
+“别开别的”是一款面向 macOS 的专注工具。你先写下自己的计划，选择这段时间允许使用的 App，然后开始。App限制会生效。
 
 它和普通专注工具最大的区别是：不只有你的计划，还会根据计划和设定好的工作与休息时间，该专注时就专注，该休息时就休息。在你准备打开其他 App 时，自动隐藏其他App，把你带回
 当前任务。不让你因为浏览其他内容而分心。
@@ -24,8 +24,8 @@
 
 ## 第一次使用
 
-1. 下载并解压安装包，将“Only One.app”拖入“应用程序”。
-2. 按首次提示授予“Only One.app”磁盘访问权限。
+1. 下载并解压安装包，将“别开别的.app”拖入“应用程序”。
+2. 按首次提示授予“别开别的.app”磁盘访问权限。
 3. 按首次提示添加三个随 App 附带的勿扰模式快捷指令。
 4. 点击右上角齿轮图标，添加专注期间允许使用的 App。
 5. 在 App 内点击“开始”，或从系统菜单栏打开勿扰模式。
@@ -34,11 +34,11 @@
 开了 （其他提示此软件已损坏的App也可以用这个软件修复哦)
 
 
-# Don’t Open Anything Else · Only One
+# 别开别的 · Only One
 
-> Do you find yourself unable to resist clicking on social media or other browser apps when you should be working or studying? To solve this problem, I developed the “Only One” app.
+> Do you find yourself unable to resist clicking on social media or other browser apps when you should be working or studying? To solve this problem, I developed the “别开别的” app.
 
-“Don’t Open Anything Else” is a focus tool for macOS. First, you write down your schedule, select the apps you want to allow during that 
+“别开别的” is a focus tool for macOS. First, you write down your schedule, select the apps you want to allow during that 
 time, and then get started. The app restrictions will take effect.
 
 The biggest difference between this and ordinary focus tools is that it doesn’t just rely on your schedule—it also uses your schedule and 
@@ -63,8 +63,8 @@ System Requirements: **macOS 13 Ventura or later**
 
 ## Getting Started
 
-1. Download and unzip the installer package, then drag “Only One.app” into “Applications.”
-2. Grant “Only One.app” disk access when prompted for the first time.
+1. Download and unzip the installer package, then drag “别开别的.app” into “Applications.”
+2. Grant “别开别的.app” disk access when prompted for the first time.
 3. Add the three Do Not Disturb shortcuts included with the app when prompted for the first time.
 4. Click the gear icon in the top-right corner to add apps allowed during Focus sessions.
 5. Click “Start” within the app, or enable Do Not Disturb mode from the system menu bar.
