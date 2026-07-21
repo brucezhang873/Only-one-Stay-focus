@@ -18,7 +18,6 @@
 
 ## 下载
 
-[访问产品介绍与下载页面](https://brucezhang873.github.io/Only-One-Stay-focus/)
 
 当前版本：**2.4.4**  
 系统要求：**macOS 13 Ventura 或更高版本**
