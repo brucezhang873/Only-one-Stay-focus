@@ -29,6 +29,7 @@
 3. 按首次提示添加三个随 App 附带的勿扰模式快捷指令。
 4. 点击右上角齿轮图标，添加专注期间允许使用的 App。
 5. 在 App 内点击“开始”，或从系统菜单栏打开勿扰模式。
+
 注！！！ 当前安装包采用本机签名。如果 macOS 第一次打开时可能提示此软件已损坏，请打开附带的“Auto Fix”App,在应用程序中找到“别开别的”然后拖入进行修复,软件就可以正常打
 开了 （其他提示此软件已损坏的App也可以用这个软件修复哦)
 
@@ -67,6 +68,7 @@ System Requirements: **macOS 13 Ventura or later**
 3. Add the three Do Not Disturb shortcuts included with the app when prompted for the first time.
 4. Click the gear icon in the top-right corner to add apps allowed during Focus sessions.
 5. Click “Start” within the app, or enable Do Not Disturb mode from the system menu bar.
+
 Note!!! The current installation package is self-signed. If macOS prompts you that this software is damaged when you open it for the first
 time, please open the included “Auto Fix” app, locate “Only One” in the list of applications, and drag it into the app to repair it. The
 software will then open normally
