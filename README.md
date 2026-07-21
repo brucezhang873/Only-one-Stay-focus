@@ -1,4 +1,4 @@
-# 别开别的 · Only One  一次只干一件事
+# 别开别的 · Only One        一次只干一件事
 
 > 你是否在该工作或学习的时候鼠标还忍不住点向那些社交媒体，或者浏览器App？为了解决这个烦恼，我开发出了“别开别的”App。
 
@@ -34,7 +34,7 @@
 开了 （其他提示此软件已损坏的App也可以用这个软件修复哦)
 
 
-# 别开别的 · Only One
+# 别开别的 · Only One        Do one thing at a time
 
 > Do you find yourself unable to resist clicking on social media or other browser apps when you should be working or studying? To solve this problem, I developed the “别开别的” app.
 
